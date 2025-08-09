@@ -1,0 +1,5 @@
+*.csv
+*.log
+.typos_cache.json
+data/typos_raw.json
+data/typos_reviewed.json
